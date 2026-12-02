@@ -1,8 +1,8 @@
 {
-    "sha256":  "621eb37f18cf9e016bbc812dc80275b20dea431428887a94800d1df778a31631",
+    "sha256":  "312000f5b9e39b5bd836a94e62597a69d46bbfa5ee4cb1fdcef960cac123b8cb",
     "exe":  "https://raw.githubusercontent.com/Maksym5653/WhyLauncher/main/WhyLauncher.exe",
-    "version":  "2.3.5",
-    "size":  2876928,
+    "version":  "2.3.6",
+    "size":  2877440,
     "notes":  [
                   "Вбудований мод WhyMods (Рулетка удачі з анімаціями та звуками + Розкрафтовувач) для Forge 26.3 і Fabric 26.3",
                   "Нова вкладка «Моди» зверху: керування модами клієнта та додавання WhyMods на локальні сервери в 1 клік",
